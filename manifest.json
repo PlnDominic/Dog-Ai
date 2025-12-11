@@ -1,0 +1,15 @@
+{
+  "name": "DogAI Assistant",
+  "short_name": "DogAI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#102216",
+  "theme_color": "#102216",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDXOQUQh2mchKGAzyxGmocX9pe-u1BGdRyBLh9TBgkLTjWsBR3augdbv_8wkfyZjUSELPXf6DoNwuitQtEWCrNbKQnmhhx63exzduQwOheueHrSQmMYRBEvHDsiciSBojLNUveKcV_mkOJs3ME4jGMQY6E14Q1iwUc3e_Qw3DJ1vILgM0iR0gFX4s8ZUzEIH9Nwa85Zzx3nh69RIGzMKX8J3kWdeRnKXRbLj26STX4r57uHquDssNzwhFmH4goKNRZoxOrNP1dyEHDG",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

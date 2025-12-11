@@ -1,0 +1,7 @@
+{
+  "name": "DogAI Assistant",
+  "description": "AI-powered dog parenting assistant for behavior analysis, health tracking, and personalized training plans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
